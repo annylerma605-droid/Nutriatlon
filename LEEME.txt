@@ -1,0 +1,13 @@
+NUTRIATLÓN — TEMPORADA 01
+
+Contenido:
+- index.html: mini sitio web responsive.
+
+Cómo abrir:
+1. Extrae el archivo ZIP.
+2. Abre la carpeta nutriatlon_web.
+3. Abre index.html con Chrome, Safari, Edge o Firefox.
+
+La tipografía Barlow Condensed e Inter se carga desde Google Fonts cuando hay conexión a internet. Si no hay conexión, se usan fuentes de respaldo del dispositivo.
+
+Nota: La página presenta la información de los dos documentos proporcionados. Para pagos e inscripción, solicita los datos directamente al nutriólogo.
